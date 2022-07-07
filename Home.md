@@ -1,0 +1,2 @@
+Welcome to the FEMU-for-Damage-Detection-in-Bridge-using-PSO-OAPI-in-SAP2000 wiki!
+This is Mohammad Talebi. In this project I have developed an advanced finite element model updating procedure to detect damage value in a given Bridge structure under the efect of a known moving Load and having sensor measurments using Partice Swarm Optimization. I hope you enjoy this unique code, please feel free to contact me for collaboarting in structural health monitoring projects! It would be highly appreiciated if you could cite my work. Kind Regards!
